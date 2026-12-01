@@ -2,36 +2,71 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,30,40&height=220&section=header&text=Code%20•%20Build%20•%20Innovate&fontSize=35&fontColor=ffffff&fontAlignY=35&desc=Turning%20Ideas%20into%20Real%20Solutions&descSize=18&descAlignY=60" width="100%"/>
 </div>
 
-<div align="center">
-  
-  # 👋 Hi, I'm Muhammad Jawad
-  ### **AI-Assisted Full-Stack Developer | Building Innovative Solutions**
-
-  <p>
-    <img src="https://img.shields.io/badge/BS%20Computer%20Science-Khushal%20Khan%20Khattak%20University-blue?style=for-the-badge&logo=bookstack" />
-    <img src="https://img.shields.io/badge/Location-Pakistan-red?style=for-the-badge&logo=mappin" />
-    <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-success?style=for-the-badge" />
-  </p>
-
-  <p align="center">
-    Passionate Computer Science graduate, focused on developing modern web applications, exploring new technologies, and solving real-world problems.
-  </p>
-</div>
+<table align="center" border="0">
+  <tr>
+    <td align="center" width="30%">
+      <img src="https://avatars.githubusercontent.com/u/jawadkhattak0001-hash" width="160" height="160" style="border-radius: 50%; border: 4px solid #3b82f6;" />
+    </td>
+    <td align="left" width="70%">
+      <h1>Muhammad Jawad <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/git.png" width="20" height="20"></h1>
+      <p><b>AI-Assisted Full-Stack Developer | Building Innovative Solutions</b></p>
+      <p>
+        <img src="https://img.shields.io/badge/BS%20Computer%20Science-blue?style=flat-square&logo=bookstack" />
+        <img src="https://img.shields.io/badge/Pakistan-red?style=flat-square&logo=mappin" />
+        <img src="https://img.shields.io/badge/Open%20to%20Opportunities-success?style=flat-square" />
+      </p>
+      <p>Passionate Computer Science graduate, focused on developing modern web applications, exploring new technologies, and solving real-world problems.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### ⭐ Featured Projects
 
 <div align="center">
-
-| Project Name | Description | Technologies | Link |
-| :--- | :--- | :--- | :--- |
-| **🚨 Online Smart FIR System** | Digital FIR management system with modern interface. | JavaScript, Web Development | [View Repo](https://github.com/jawadkhattak0001-hash/Online-Smart-FIR-System) |
-| **⚙️ Left Factoring Automation Tool** | Automated left factoring for Context-Free Grammars. | Python, Tkinter | [View Repo](https://github.com/jawadkhattak0001-hash) |
-| **🎓 Student Admission System** | Manage student admissions efficiently. | PHP, MySQL | [View Repo](https://github.com/jawadkhattak0001-hash) |
-| **⭐ Student Feedback System** | Collect and manage feedback online. | PHP, MySQL | [View Repo](https://github.com/jawadkhattak0001-hash) |
-| **💻 Web Development Tasks** | Portfolio & To-Do List apps. | HTML, JavaScript | [View Repo](https://github.com/jawadkhattak0001-hash) |
-
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <b>🚨 Online Smart FIR System</b><br><br>
+      Digital FIR management system with modern interface.<br><br>
+      <code>JavaScript</code> <code>Web Development</code><br><br>
+      <a href="https://github.com/jawadkhattak0001-hash/Online-Smart-FIR-System">[View Repo]</a>
+    </td>
+    <td width="33%" align="center">
+      <b>⚙️ Left Factoring Tool</b><br><br>
+      Automated left factoring for Context-Free Grammars.<br><br>
+      <code>Python</code> <code>Tkinter</code><br><br>
+      <a href="https://github.com/jawadkhattak0001-hash">[View Repo]</a>
+    </td>
+    <td width="33%" align="center">
+      <b>🎓 Student Admission System</b><br><br>
+      Manage student admissions efficiently.<br><br>
+      <code>PHP</code> <code>MySQL</code><br><br>
+      <a href="https://github.com/jawadkhattak0001-hash">[View Repo]</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center">
+      <b>⭐ Student Feedback System</b><br><br>
+      Collect and manage feedback online.<br><br>
+      <code>PHP</code> <code>MySQL</code><br><br>
+      <a href="https://github.com/jawadkhattak0001-hash">[View Repo]</a>
+    </td>
+    <td width="33%" align="center">
+      <b>💻 Web Development Tasks</b><br><br>
+      Portfolio & To-Do List apps.<br><br>
+      <code>HTML</code> <code>JavaScript</code><br><br>
+      <a href="https://github.com/jawadkhattak0001-hash">[View Repo]</a>
+    </td>
+    <td width="33%" align="center">
+      <b>🚀 More Projects</b><br><br>
+      Explore all repositories on GitHub.<br><br>
+      <code>GitHub</code><br><br>
+      <a href="https://github.com/jawadkhattak0001-hash?tab=repositories">[View All]</a>
+    </td>
+  </tr>
+</table>
 </div>
 
 ---
@@ -39,11 +74,7 @@
 ### 🚀 Tech Stack & Skills
 
 <div align="center">
-
-| Frontend & Languages | Backend & Databases | Tools & DevOps |
-| :---: | :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=html,css,js,python,php,java" /> | <img src="https://skillicons.dev/icons?i=react,nodejs,express,mysql" /> | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" /> |
-
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,php,java,react,nodejs,express,mysql,git,github,vscode,postman" />
 </div>
 
 ---
