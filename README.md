@@ -1,125 +1,173 @@
-<div align="center">
+\<!-- ================= PROFILE HEADER ================= -->
 
-# Muhammad Jawad
+\<div align="center">
 
-### AI-Assisted Full-Stack Developer
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:6A1B9A,100:00BCD4&height=220&section=header&text=Muhammad%20Jawad&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20Web%20%26%20Mobile%20Application%20Development&descAlignY=60&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:0D47A1,50:6A1B9A,100:00BCD4\&height=220\&section=header\&text=Muhammad%20Jawad\&fontSize=55\&fontColor=ffffff\&fontAlignY=38\&desc=Software%20Developer%20%7C%20Web%20%26%20Mobile%20Application%20Development\&descAlignY=60\&descSize=16)" width="100%" />
 
-**Code · Build · Innovate**  
-*Turning Ideas into Real Solutions*
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00C8FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+Profile!;Building+Practical+Software+Solutions;Web+%26+Mobile+Application+Development;Learn+%7C+Build+%7C+Innovate](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=21\&pause=1000\&color=00C8FF\&center=true\&vCenter=true\&width=700\&lines=Welcome+to+my+GitHub+Profile!;Building+Practical+Software+Solutions;Web+%26+Mobile+Application+Development;Learn+%7C+Build+%7C+Innovate)" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-jawadkhattak0001--hash-181717?style=for-the-badge&logo=github)](https://github.com/jawadkhattak0001-hash)
-![Location](https://img.shields.io/badge/Location-Pakistan-0A66C2?style=for-the-badge&logo=googlemaps&logoColor=white)
-![Degree](https://img.shields.io/badge/BS-Computer%20Science-6C63FF?style=for-the-badge)
+\<br/>
 
-</div>
+\<a href="[https://github.com/jawadkhattak0001-hash](https://github.com/jawadkhattak0001-hash)">
+\<img src="[https://img.shields.io/badge/GitHub-jawadkhattak0001--hash-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-jawadkhattak0001--hash-181717?style=for-the-badge\&logo=github)"/>
+\</a>
+\<img src="[https://img.shields.io/badge/Location-Pakistan-00897B?style=for-the-badge&logo=googlemaps&logoColor=white](https://img.shields.io/badge/Location-Pakistan-00897B?style=for-the-badge\&logo=googlemaps\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Open_to-Opportunities-16A34A?style=for-the-badge](https://img.shields.io/badge/Open_to-Opportunities-16A34A?style=for-the-badge)"/>
 
----
-
-## 👨‍💻 About Me
-
-I am a Computer Science graduate interested in web and software development. I enjoy exploring technologies, building practical projects, and using AI-assisted tools to turn ideas into working solutions. I am continuously improving my programming and problem-solving skills.
-
-- 🎓 **Education:** BS Computer Science
-- 📍 **Location:** Pakistan
-- 💻 **Interests:** Web Development, Software Engineering, Python Programming
-- 🌱 **Currently learning:** Front-End and Full-Stack Web Development
-- 🤝 **Open to:** Learning opportunities, collaborations, and entry-level opportunities
+\</div>
 
 ---
 
-## 🧰 Tech Stack & Tools
+\<h2 align="center">👨‍💻 About Me\</h2>
 
-<div align="center">
+I'm **Muhammad Jawad**, a Computer Science graduate from **Khushal Khan Khattak University, Karak, Pakistan**.
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,python,php,java,react,nodejs,mongodb,mysql,git,github,vscode&perline=7)](https://skillicons.dev)
+I am passionate about software development, modern web technologies, mobile applications, and programming. I enjoy transforming ideas into practical applications and continuously improving my technical abilities through hands-on projects.
 
-</div>
-
----
-
-## ⭐ Featured Projects
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3>🚔 Online Smart FIR System</h3>
-      <p>A web-based digital FIR management concept designed to make FIR-related processes more accessible.</p>
-      <p><b>Technologies:</b> JavaScript · Web Development</p>
-      <p><i>Repository link: add your project URL</i></p>
-    </td>
-    <td width="50%">
-      <h3>⚙️ Left Factoring Automation Tool</h3>
-      <p>A tool for automating left factoring in context-free grammars.</p>
-      <p><b>Technologies:</b> Python · Tkinter</p>
-      <p><i>Repository link: add your project URL</i></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>🎓 Student Admission System</h3>
-      <p>A student admission management project.</p>
-      <p><b>Technologies:</b> PHP · MySQL</p>
-      <p><i>Repository link: add your project URL</i></p>
-    </td>
-    <td width="50%">
-      <h3>💬 Student Feedback System</h3>
-      <p>A web application for collecting and storing student feedback.</p>
-      <p><b>Technologies:</b> PHP · MySQL · HTML · CSS</p>
-      <p><i>Repository link: add your project URL</i></p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2">
-      <h3>🌐 Web Development Tasks</h3>
-      <p>A collection of front-end practice tasks and small web applications, including portfolio and to-do list concepts.</p>
-      <p><b>Technologies:</b> HTML · CSS · JavaScript</p>
-      <p><i>Repository link: add your project URL</i></p>
-    </td>
-  </tr>
-</table>
+- 🎓 **Education:** BS Computer Science (2022–2026)
+- 🏛️ **University:** Khushal Khan Khattak University, Karak
+- 💻 **Interests:** Software, Web & Mobile Application Development
+- 🐍 **Programming:** Python, JavaScript, PHP, Java
+- 🌍 **Location:** Pakistan
+- 🤝 **Availability:** Open to Jobs, Internships & Collaborations
 
 ---
 
-## 📊 GitHub Statistics
+\<h2 align="center">⚡ Technical Skills & Technologies\</h2>
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jawadkhattak0001-hash&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Muhammad Jawad's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jawadkhattak0001-hash&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-</div>
+\<h3 align="center">Programming Languages\</h3>
 
-<div align="center">
-  <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=jawadkhattak0001-hash&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</div>
+\<div align="center"> \<img src="[https://skillicons.dev/icons?i=python,javascript,php,java](https://skillicons.dev/icons?i=python,javascript,php,java)" /> \</div>
 
----
+\<h3 align="center">Web & Mobile Development\</h3>
 
-## 📈 Contribution Activity
+\<div align="center">
+\<img src="[https://skillicons.dev/icons?i=html,css,react,nodejs,express,reactnative,expo](https://skillicons.dev/icons?i=html,css,react,nodejs,express,reactnative,expo)" />
+\</div>
 
-<div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=jawadkhattak0001-hash&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph" />
-</div>
+\<h3 align="center">Databases & Development Tools\</h3>
 
----
-
-## ❤️ Interests
-
-- Web & Mobile Development
-- Python Programming
-- Software Engineering
-- Problem Solving
-- Emerging Technologies
+\<div align="center">
+\<img src="[https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode](https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode)" />
+\</div>
 
 ---
 
-## 🤝 Connect With Me
+\<h2 align="center">🚀 Featured Projects\</h2>
 
-<div align="center">
+\<table> \<tr> \<td width="50%" valign="top">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/jawadkhattak0001-hash)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jawad031788@gmail.com)
+\<h3>🌐 Online Smart FIR System\</h3>
 
-**Pakistan**
+Final Year Project focused on digital FIR management and online reporting.
 
-*Let's Build Something Great Together!*
+**Technology:** JavaScript and web technologies.
 
-</div>
+\<a href="[https://github.com/jawadkhattak0001-hash/online-smart-fir-system](https://github.com/jawadkhattak0001-hash/online-smart-fir-system)">
+\<img src="[https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+
+\</td>
+\<td width="50%" valign="top">
+
+\<h3>⚙️ Left Factoring Automation Tool\</h3>
+
+A Python desktop application for automating left factoring in Context-Free Grammar.
+
+**Technology:** Python, Tkinter.
+
+\<a href="[https://github.com/jawadkhattak0001-hash/Left-Factoring-Tool](https://github.com/jawadkhattak0001-hash/Left-Factoring-Tool)">
+\<img src="[https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+\<h3>🎓 Student Admission System\</h3>
+
+An academic project for student admission management.
+
+**Technology:** Java.
+
+\<a href="[https://github.com/jawadkhattak0001-hash/AdmissionSystem](https://github.com/jawadkhattak0001-hash/AdmissionSystem)">
+\<img src="[https://img.shields.io/badge/VIEW_PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-0891B2?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+
+\</td>
+\<td width="50%" valign="top">
+
+\<h3>📋 Student Feedback System\</h3>
+
+A web-based academic project for student feedback management.
+
+**Technology:** PHP.
+
+\<a href="[https://github.com/jawadkhattak0001-hash/Feedback-System-PHP](https://github.com/jawadkhattak0001-hash/Feedback-System-PHP)"> \<img src="[https://img.shields.io/badge/VIEW_PROJECT-DB2777?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-DB2777?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+
+\</td> \</tr> \</table>
+
+\<div align="center">
+
+\<h3>💻 Web Development Internship Projects\</h3>
+
+Personal Portfolio and To-Do List applications.
+
+\<a href="[https://github.com/jawadkhattak0001-hash/RhombixTechnologies_Tasks](https://github.com/jawadkhattak0001-hash/RhombixTechnologies_Tasks)">
+\<img src="[https://img.shields.io/badge/EXPLORE_PROJECTS-F59E0B?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_PROJECTS-F59E0B?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+
+\</div>
+
+---
+
+\<h2 align="center">📊 GitHub Analytics\</h2>
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=jawadkhattak0001-hash&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=jawadkhattak0001-hash\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=jawadkhattak0001-hash&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=jawadkhattak0001-hash\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\<br/>\<br/>
+
+\<img width="75%" src="[https://streak-stats.demolab.com?user=jawadkhattak0001-hash&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=jawadkhattak0001-hash\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+---
+
+\<h2 align="center">🎯 Professional Interests\</h2>
+
+\<div align="center">
+
+\<img src="[https://img.shields.io/badge/Software_Development-2563EB?style=for-the-badge](https://img.shields.io/badge/Software_Development-2563EB?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Web_Development-0891B2?style=for-the-badge](https://img.shields.io/badge/Web_Development-0891B2?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Mobile_Applications-7C3AED?style=for-the-badge](https://img.shields.io/badge/Mobile_Applications-7C3AED?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Python_Programming-CA8A04?style=for-the-badge](https://img.shields.io/badge/Python_Programming-CA8A04?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Artificial_Intelligence-DB2777?style=for-the-badge](https://img.shields.io/badge/Artificial_Intelligence-DB2777?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Problem_Solving-059669?style=for-the-badge](https://img.shields.io/badge/Problem_Solving-059669?style=for-the-badge)"/>
+
+\</div>
+
+---
+
+\<h2 align="center">🤝 Let's Connect\</h2>
+
+\<div align="center">
+
+\<a href="[https://github.com/jawadkhattak0001-hash](https://github.com/jawadkhattak0001-hash)">
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+
+\<!-- Add your actual LinkedIn URL and professional email here -->
+
+\<br/>\<br/>
+
+**Interested in meaningful projects, professional opportunities, and collaboration.**
+
+\</div>
+
+\<div align="center">
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00BCD4,50:6A1B9A,100:0D47A1&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00BCD4,50:6A1B9A,100:0D47A1\&height=120\&section=footer)" width="100%"/>
+
+**BUILD • LEARN • INNOVATE**
+
+\</div>
