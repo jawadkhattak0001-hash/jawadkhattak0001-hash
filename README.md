@@ -1,62 +1,112 @@
-<div align="center">
+# 👋 Hi, I'm Muhammad Jawad
 
-<!-- HEADER BANNER -->
-<img src="https://raw.githubusercontent.com/jawadkhattak0001-hash/jawadkhattak0001-hash/main/muhammad_jawad_github_banner.png" width="100%" alt="GitHub Banner">
+### AI-Assisted Full-Stack Developer | MERN Stack | Web & Mobile Application Development
 
-<br/><br/>
-
-<!-- ANIMATED TYPING HEADER -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2500&pause=1000&color=00F0FF&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Muhammad+Jawad!+%F0%9F%91%8B;BS+Computer+Science+Graduate+%F0%9F%8E%93;Web+%26+Mobile+App+Developer+%F0%9F%92%BB;MERN+Stack+Enthusiast+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
-
-<br/><br/>
-
-<!-- COLORFUL STATUS BADGES -->
-<p align="center">
-  <img src="https://img.shields.io/badge/Location-Pakistan-FF007F?style=for-the-badge&logo=googlemaps&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Degree-BS%20CS-00E5FF?style=for-the-badge&logo=academicons&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Status-Open%20To%20Work-00FF66?style=for-the-badge&logo=github&logoColor=black"/>
-</p>
-
-</div>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00C7D9&center=true&vCenter=true&width=650&lines=Building+Practical+Software+Solutions;Full-Stack+Web+Development;Mobile+App+Development;Python+Automation+%26+Problem+Solving;Always+Learning+New+Technologies](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=00C7D9\&center=true\&vCenter=true\&width=650\&lines=Building+Practical+Software+Solutions;Full-Stack+Web+Development;Mobile+App+Development;Python+Automation+%26+Problem+Solving;Always+Learning+New+Technologies)" alt="Typing SVG" /> \</p>
 
 ---
 
-## 👨‍💻 <span style="color: #00F0FF;">About Me</span>
+## 🚀 About Me
 
-<p align="left">
-I'm <b>Muhammad Jawad</b>, a passionate Computer Science graduate from Khushal Khan Khattak University, Karak, Pakistan. I love building high-performance web and mobile applications using modern technologies.
-</p>
+I'm **Muhammad Jawad**, a Computer Science graduate from **Khushal Khan Khattak University, Karak, Pakistan**.
 
-<ul>
-  <li>🎓 <b>Graduation:</b> BS Computer Science (2022–2026)</li>
-  <li>💻 <b>Specialization:</b> Web & Mobile Application Development</li>
-  <li>🚀 <b>Tech Focus:</b> MERN Stack & Cross-Platform Mobile Apps</li>
-  <li>🤝 <b>Collaboration:</b> Open to Remote Jobs, Internships & Software Projects</li>
-</ul>
+I'm interested in building practical software solutions through web development, mobile application development, and programming.
+
+My primary focus is Full-Stack Development, particularly the MERN ecosystem. I also explore AI-assisted development tools to improve my coding workflow, debugging, and productivity.
+
+- 🎓 **Education:** BS Computer Science (2022–2026)
+- 💻 **Specialization:** Web & Mobile Application Development
+- ⚡ **Primary Focus:** MERN Stack Development
+- 📱 **Mobile Development:** React Native & Expo
+- 🐍 **Programming:** Python
+- 🤖 **Exploring:** AI Tools & AI-Assisted Development
+- 🌍 **Location:** Pakistan
+- 🤝 **Open to:** Entry-Level Opportunities, Internships & Collaborations
 
 ---
 
-## ⚡ <span style="color: #FF007F;">Tech Stack & Skills</span>
+## 🛠️ Technical Skills
 
-<div align="center">
+### Programming & Web Technologies
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,python,php,java](https://skillicons.dev/icons?i=html,css,js,python,php,java)" /> \</p>
 
-<p>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Expo-000000?style=for-the-badge&logo=expo&logoColor=white" />
-</p>
+### Frameworks & Development
 
-<p>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="
+\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,react,reactnative,expo](https://skillicons.dev/icons?i=nodejs,express,react,reactnative,expo)" /> \</p>
+
+### Databases & Tools
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode](https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode)" />
+\</p>
+
+---
+
+## 💼 Featured Projects
+
+### 1. Online Smart FIR System
+
+A Final Year Project focused on developing an online system for digital FIR management.
+
+**Technology:** JavaScript and related web technologies.
+
+🔗 [View Repository](https://github.com/jawadkhattak0001-hash/online-smart-fir-system)
+
+### 2. Left Factoring Automation Tool
+
+A Python-based Compiler Construction project that automates left factoring in Context-Free Grammar using a Tkinter graphical interface.
+
+**Technology:** Python, Tkinter.
+
+🔗 [View Repository](https://github.com/jawadkhattak0001-hash/Left-Factoring-Tool)
+
+### 3. Student Admission System
+
+An academic project focused on student admission management.
+
+🔗 [View Repository](https://github.com/jawadkhattak0001-hash/AdmissionSystem)
+
+### 4. Student Feedback System
+
+A PHP-based academic project for collecting and managing student feedback.
+
+**Technology:** PHP.
+
+🔗 [View Repository](https://github.com/jawadkhattak0001-hash/Feedback-System-PHP)
+
+### 5. Web Development Internship Tasks
+
+A collection of practical web development tasks, including a personal portfolio and a To-Do List application.
+
+**Technology:** HTML, CSS, JavaScript.
+
+🔗 [View Repository](https://github.com/jawadkhattak0001-hash/RhombixTechnologies_Tasks)
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=jawadkhattak0001-hash&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=jawadkhattak0001-hash\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=jawadkhattak0001-hash&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=jawadkhattak0001-hash\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=jawadkhattak0001-hash&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=jawadkhattak0001-hash\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+## 🎯 Current Goals
+
+- Strengthening Full-Stack Development skills.
+- Building practical web and mobile applications.
+- Improving problem-solving and programming skills.
+- Exploring AI-assisted software development.
+- Learning and applying modern development technologies.
+
+---
+
+## 🤝 Let's Connect
+
+\<p align="center">   \<a href="[https://github.com/jawadkhattak0001-hash](https://github.com/jawadkhattak0001-hash)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+
+\<p align="center">   💡 \<b>Learning, Building, Improving — One Project at a Time.\</b> \</p>
+
+\<p align="center">   ⭐ Thanks for visiting my GitHub profile! \</p>
