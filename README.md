@@ -1,85 +1,75 @@
+<!-- Typing Animation Header -->
 <div align="center">
-
-# 🌟 Hey there, I'm Muhammad Jawad! 
-### 🚀 AI-Assisted Full-Stack Developer | Building Next-Gen Web Solutions
-
-[![Profile Views](https://komarev.com/ghpvc/?username=jawadkhattak0001-hash&color=brightgreen&style=flat-square)](https://github.com/jawadkhattak0001-hash)
-[![GitHub Followers](https://img.shields.io/github/followers/jawadkhattak0001-hash?style=flat-square&logo=github&color=orange)](https://github.com/jawadkhattak0001-hash/followers)
-[![GitHub Repositories](https://img.shields.io/github/repos/jawadkhattak0001-hash?style=flat-square&logo=git&color=success)](https://github.com/jawadkhattak0001-hash?tab=repositories)
-[![Open Source Love](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)](https://github.com/ellerbrock/open-source-contributors)
-
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2F81F7&center=true&vCenter=true&width=720&lines=Hi+there%2C+I'm+Jawad+Khattak!;BS+Computer+Science+Graduate+(2022-2026);AI-Assisted+Developer+%26+Software+Builder" alt="Typing SVG" />
 </div>
+
+<p align="center">
+  <em>Building practical, smart software solutions through AI-Assisted Development.</em>
+</p>
 
 ---
 
-### 💻 About Me
-* 🎓 **Education:** BS in Computer Science from Khushal Khan Khattak University Karak (2022–2026) | CGPA: **3.6**
-* 💡 **Core Specialization:** Merging modern software engineering with advanced AI-assisted workflows to build scalable, high-performance web applications.
-* 🏆 **Achievement:** Awarded a laptop under the **PM Laptop Scheme 2025**.
-* 🌐 **Continuous Learning:** Completed specialized online courses, including *Introduction to Artificial Intelligence* from Simplilearn and programs from Learnetsy Innovista.
-* 🎯 **Objective:** Actively exploring innovative tech, solving real-world problems, and open to exciting software engineering opportunities.
+### 👨‍💻 About Me
+
+- 🎓 **Education:** Bachelor of Science in Computer Science — *Khushal Khan Khattak University, Karak* (2022–2026 | CGPA: 3.6/4.0)
+- 💡 **Focus Area:** AI-Assisted Development, Rapid Prototyping & Full-Stack Web Applications
+- 🏆 **Honors:** Recipient of the **Prime Minister's Laptop Scheme (2025)**
+- 📜 **Certifications:**
+  - *Introduction to Artificial Intelligence* — Simplilearn
+  - *Certification Program* — Learnetsy Innovista
+- 🎯 **Next Goal:** Pursuing a Master's degree in Computer Science / Software Engineering
+- 🎙️ **Content Creation:** Creator of **Awami AI** (Urdu AI tutorials & tech insights)
 
 ---
 
-### 🛠️ Tech Stack & Skills
+### 🛠️ Tech Stack & Tools
 
-<div align="center">
-
-| Category | Technologies & Tools |
-| :--- | :--- |
-| **Languages & Web** | `HTML5`, `CSS3`, `JavaScript`, `Python`, `PHP`, `Java` |
-| **Frameworks & Libraries** | `React.js`, `Node.js`, `Tkinter` |
-| **Databases** | `MySQL` |
-| **Tools & Version Control** | `Git`, `GitHub`, `VS Code`, `MS Office` |
-| **Methodologies** | `AI-Assisted Development`, `Problem Solving`, `Software Engineering` |
-
-</div>
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,php,java,react,nodejs,mysql,git,github,vscode" />
-</div>
+<p align="left">
+  <img src="https://img.shields.io/badge/AI--Assisted_Dev-2F81F7?style=for-the-badge&logo=openai&logoColor=white" alt="AI-Assisted Development" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/MS_Office-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white" alt="MS Office" />
+</p>
 
 ---
 
 ### 🚀 Featured Projects
 
+| Project Name | Tech | Description | Repository |
+| :--- | :---: | :--- | :---: |
+| **Online Smart FIR System** | `JavaScript` | *(Final Year Project)* Digital policing and complaint management system to streamline FIR registration and tracking. | [View Code](https://github.com/jawadkhattak0001-hash/online-smart-fir-system) |
+| **Left-Factoring-Tool** | `Python` | Compiler construction utility designed to automate left-factoring of context-free grammars. | [View Code](https://github.com/jawadkhattak0001-hash/Left-Factoring-Tool) |
+| **Feedback-System-PHP** | `PHP` | Web-based user feedback collection and management portal. | [View Code](https://github.com/jawadkhattak0001-hash/Feedback-System-PHP) |
+| **AdmissionSystem** | `Java` | Desktop/console-based student admission and record management system. | [View Code](https://github.com/jawadkhattak0001-hash/AdmissionSystem) |
+| **RhombixTechnologies_Tasks** | `HTML` | Collection of frontend web development projects and UI tasks. | [View Code](https://github.com/jawadkhattak0001-hash/RhombixTechnologies_Tasks) |
+
+---
+
+### 📊 GitHub Analytics
+
 <div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=jawadkhattak0001-hash&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jawadkhattak0001-hash&layout=compact&langs_count=6&theme=tokyonight" alt="Top Languages" />
+</div>
 
-| Project Name | Description | Tech Stack / Link |
-| :--- | :--- | :--- |
-| **[Online Smart FIR System](https://github.com/jawadkhattak0001-hash/Online-Smart-FIR-System)** | Digital FIR management system with a modern, intuitive interface, built using AI assistance. | `JavaScript` • `Web Development` |
-| **[Left Factoring Automation Tool](https://github.com/jawadkhattak0001-hash)** | Automated tool for left factoring in Context-Free Grammars. | `Python` • `Tkinter` |
-| **[Student Admission System](https://github.com/jawadkhattak0001-hash)** | Efficient system designed to manage student admissions and records seamlessly. | `PHP` • `MySQL` |
-| **[Student Feedback System](https://github.com/jawadkhattak0001-hash)** | Platform to collect, analyze, and manage user/student feedback online. | `PHP` • `MySQL` |
-| **[Web Development Tasks](https://github.com/jawadkhattak0001-hash)** | A collection of interactive portfolio templates and To-Do list applications. | `HTML` • `JavaScript` |
-
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jawadkhattak0001-hash&theme=tokyonight" alt="GitHub Streak" />
 </div>
 
 ---
 
-### 📊 GitHub Statistics & Analytics
+### 🤝 Connect With Me
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jawadkhattak0001-hash&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jawadkhattak0001-hash&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jawadkhattak0001-hash&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
-</div>
-
----
-
-### 📫 Connect With Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jawadkhattak0001-hash)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
-
-</div>
-
-<div align="center">
-  <h3>✨ Let's Build Something Great Together! ✨</h3>
-</div>
+<p align="left">
+  <a href="https://linkedin.com/in/YOUR-LINKEDIN-USERNAME" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:YOUR-EMAIL@example.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
